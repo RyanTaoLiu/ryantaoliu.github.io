@@ -117,49 +117,49 @@
   "publications": [
     {
       "name": "Co-optimization of structure and manufacturable semi-continuous layers for laminated composites",
-      "publisher": "ACM Transactions on Graphics (SIGGRAPH 2026), 45(4), Article 146, 2026",
+      "publisher": "ACM Transactions on Graphics (SIGGRAPH 2026), 45(4), Article 146, 2026. DOI: 10.1145/3811393",
       "releaseDate": "2026",
       "website": "https://doi.org/10.1145/3811393",
       "summary": "Tao LIU, Aoran Lyu, Yongxue Chen, Yu Jiang, Michael Petty, Charlie C.L. Wang"
     },
     {
       "name": "Neural co-optimization of structural topology, manufacturable layers, and path orientations for fiber-reinforced composites",
-      "publisher": "ACM Transactions on Graphics (TOG), 2025 (Monthly Paper Award, School of Engineering, University of Manchester)",
+      "publisher": "ACM Transactions on Graphics (TOG), 2025. DOI: 10.1145/3730922. Monthly Paper Award, School of Engineering, University of Manchester",
       "releaseDate": "2025",
       "website": "https://ryantaoliu.github.io/NeuralTOMO/",
       "summary": "Tao LIU, Tianyu Zhang, Yongxue Chen, Weiming Wang, Yu Jiang, Yuming Huang, Charlie Wang"
     },
     {
       "name": "Neural Slicer for Multi-Axis 3D Printing",
-      "publisher": "ACM Transactions on Graphics (TOG)",
+      "publisher": "ACM Transactions on Graphics (TOG), 2024. DOI: 10.1145/3658212",
       "releaseDate": "2024",
       "website": "https://ryantaoliu.github.io/NeuralSlicer/",
       "summary": "Tao LIU, Tianyu Zhang, Yongxue Chen, Yuming Huang, Charlie Wang"
     },
     {
       "name": "Curve-Based Slicer for Multi-Axis DLP 3D Printing",
-      "publisher": "ACM Transactions on Graphics (TOG), 44(6):1--14, 2025 (Best Paper Award)",
+      "publisher": "ACM Transactions on Graphics (TOG), 44(6), Article 194, 2025. DOI: 10.1145/3763352. Best Paper Award",
       "releaseDate": "2025",
       "website": "https://chengkai-dai.github.io/curved_dlp_slicer/",
       "summary": "Chengkai Dai, Tao LIU, Dezhao Guo, Binzhi Sun, Guoxin Fang, Yeung Yam, Charlie C. L. Wang"
     },
     {
       "name": "Can Any Model Be Fabricated? Inverse Operation Based Planning for Hybrid Additive-Subtractive Manufacturing",
-      "publisher": "ACM Transactions on Graphics (TOG), 44(6):1--14, 2025",
+      "publisher": "ACM Transactions on Graphics (TOG), 44(6), Article 191, 2025. DOI: 10.1145/3763355",
       "releaseDate": "2025",
       "website": "https://yongxue-chen.github.io/hybManuAccEro/",
       "summary": "Yongxue Chen, Tao LIU, Yuming Huang, Weiming Wang, Tianyu Zhang, Kun Qian, Zikang Shi, Charlie C. L. Wang"
     },
     {
       "name": "Toolpath generation for high density spatial fiber printing guided by principal stresses",
-      "publisher": "Composites Part B: Engineering, 2025",
+      "publisher": "Composites Part B: Engineering, 2025. DOI: 10.1016/j.compositesb.2025.112154",
       "releaseDate": "2025",
       "website": "https://doi.org/10.1016/j.compositesb.2025.112154",
       "summary": "Tianyu Zhang, Tao LIU, Neelotpal Dutta, Yongxue Chen, Renbo Su, Zhizhou Zhang, Weiming Wang, Charlie Wang"
     },
     {
       "name": "Memory-efficient modeling and slicing of large-scale adaptive lattice structures",
-      "publisher": "Journal of Computing and Information Science in Engineering, 21(6):061003, 2021",
+      "publisher": "Journal of Computing and Information Science in Engineering, 21(6), Article 061003, 2021. DOI: 10.1115/1.4050290",
       "releaseDate": "2021",
       "website": "https://doi.org/10.1115/1.4050290",
       "summary": "Shengjun LIU, Tao LIU, Qiang Zou, Weiming Wang, Eugeni L Doubrovski, Charlie CL Wang"
@@ -173,56 +173,56 @@
     },
     {
       "name": "TPMS-based mechanical bonding structures optimized by FEM with periodic boundary conditions",
-      "publisher": "Materials & Design, 263:115581, 2026",
+      "publisher": "Materials & Design, 263, Article 115581, 2026. DOI: 10.1016/j.matdes.2026.115581",
       "releaseDate": "2026",
       "website": "https://doi.org/10.1016/j.matdes.2026.115581",
       "summary": "Renbo Su, Tao LIU, Tianyu Zhang, Yingjun Tian, Romain Hautier, Weiming Wang, Charlie C.L. Wang"
     },
     {
       "name": "Compatibility-aware morphology learning for mechanical-acoustic inverse design of functionally graded metamaterials",
-      "publisher": "Computer Methods in Applied Mechanics and Engineering, vol. 463, article no. 119432, 25 pages, January 2027",
+      "publisher": "Computer Methods in Applied Mechanics and Engineering, 463, Article 119432, 2027. DOI: 10.1016/j.cma.2026.119432",
       "releaseDate": "2027",
       "website": "https://doi.org/10.1016/j.cma.2026.119432",
       "summary": "Yu Jiang, Weiming Wang, Yingjun Tian, Tao LIU, Ilinca Pastia, Michael Petty, Charlie C.L. Wang"
     },
     {
       "name": "Field optimization for scalable and distortion-aware process planning in hybrid additive-subtractive manufacturing",
-      "publisher": "ACM Transactions on Graphics (SIGGRAPH Asia 2026), vol. 45, no. 6, article no. 252, 16 pages, December 2026",
+      "publisher": "ACM Transactions on Graphics (SIGGRAPH Asia 2026), 45(6), Article 252, 2026. DOI: 10.1145/3842560",
       "releaseDate": "2026",
       "website": "https://doi.org/10.1145/3842560",
       "summary": "Yongxue Chen, Tao LIU, Aoran Lyu, Yu Jiang, Neelotpal Dutta, Charlie C.L. Wang"
     },
     {
       "name": "Feedrate optimization based on transient thermal modeling for IR-assisted 3D compaction printing of continuous carbon fiber-reinforced thermoplastics on curved surfaces",
-      "publisher": "Composites Part B: Engineering, accepted, September 2026",
+      "publisher": "Composites Part B: Engineering, accepted, 2026. DOI: 10.1016/j.compositesb.2026.114238",
       "releaseDate": "2026",
       "website": "https://dx.doi.org/10.1016/j.compositesb.2026.114238",
       "summary": "Zikang Shi, Michael Petty, Tao LIU, Charlie C.L. Wang"
     },
     {
       "name": "Force-Based Adaptive Deposition in Multi-Axis Additive Manufacturing: Low Porosity for Enhanced Strength",
-      "publisher": "Robotics and Computer-Integrated Manufacturing, 2026",
+      "publisher": "Robotics and Computer-Integrated Manufacturing, 2026. DOI: 10.1016/j.rcim.2025.103123",
       "releaseDate": "2026",
       "website": "https://github.com/yuminghuang1995/ForceBasedDeposition/",
       "summary": "Yuming Huang, Renbo Su, Kun Qian, Tianyu Zhang, Yongxue Chen, Tao LIU, Guoxin Fang, Weiming Wang, Charlie Wang"
     },
     {
       "name": "Roadmap on Artificial Intelligence-Augmented Additive Manufacturing",
-      "publisher": "Advanced Intelligent Systems, 2026",
+      "publisher": "Advanced Intelligent Systems, 2026. DOI: 10.1002/aisy.202500484",
       "releaseDate": "2026",
       "website": "https://doi.org/10.1002/aisy.202500484",
       "summary": "Ali Zolfagharian, Liuchao Jin, Qi Ge, Wei-Hsin Liao, Andrés Díaz Lantada, Francisco Franco Martínez, Tianyu Zhang, Tao LIU, Charlie C. L. Wang, and others"
     },
     {
       "name": "Co-Optimization of Tool Orientations, Kinematic Redundancy, and Waypoint Timing for Robot-Assisted Manufacturing",
-      "publisher": "IEEE Transactions on Automation Science and Engineering, 2025",
+      "publisher": "IEEE Transactions on Automation Science and Engineering, 2025. DOI: 10.1109/TASE.2025.3542218",
       "releaseDate": "2025",
       "website": "https://doi.org/10.1109/TASE.2025.3542218",
       "summary": "Yongxue Chen, Tianyu Zhang, Yuming Huang, Tao LIU, Charlie Wang"
     },
     {
       "name": "Learning Based Toolpath Planner on Diverse Graphs for 3D Printing",
-      "publisher": "ACM Transactions on Graphics (TOG), 2024",
+      "publisher": "ACM Transactions on Graphics (TOG), 2024. DOI: 10.1145/3687933",
       "releaseDate": "2024",
       "website": "https://rl-toolpath-planner.github.io",
       "summary": "Yuming Huang, Yuhu Guo, Renbo Su, Xingjian Han, Junhao Ding, Tianyu Zhang, Tao LIU, Weiming Wang, Guoxin Fang, Xu Song, and others"
