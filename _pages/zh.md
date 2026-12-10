@@ -14,7 +14,7 @@ author_profile: true
 ## 教育与科研经历
 
 - **现任博士后研究人员**，英国曼彻斯特大学，合作教授为 Charlie C. L. Wang。
-- **2023–2026 年**在英国曼彻斯特大学攻读生产与制造工程博士，已通过答辩。博士论文为 *Intelligent Geometric Frameworks for Integrated Design and Manufacturability in Multi-DoF Composite Fabrication*。
+- **2023–2026 年**在英国曼彻斯特大学攻读生产与制造工程博士。博士论文为 *Intelligent Geometric Frameworks for Integrated Design and Manufacturability in Multi-DoF Composite Fabrication*。
 - **2020 -- 2023**：科研助理，中南大学；研究数值几何处理、RBF 曲面重建与大规模自适应晶格结构建模/切片。
 - **2017 -- 2020**：理学硕士，计算数学，中南大学。
 - **2013 -- 2017**：理学学士，信息与计算科学，中南大学。

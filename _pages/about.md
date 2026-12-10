@@ -13,7 +13,7 @@ redirect_from:
 
 ## Education
 
-- **2023 -- 2026**: Ph.D. in Neural-Based Design and Manufacturing Optimization, [University of Manchester](https://www.manchester.ac.uk/), supervised by Professor Charlie C.L. Wang. Ph.D. viva passed.
+- **2023 -- 2026**: Ph.D. in Neural-Based Design and Manufacturing Optimization, [University of Manchester](https://www.manchester.ac.uk/), supervised by Professor Charlie C.L. Wang. My doctoral thesis was titled *Intelligent Geometric Frameworks for Integrated Design and Manufacturability in Multi-DoF Composite Fabrication*.
 - **Aug 2014 -- Jun 2020**: B.S. and M.S. in Computational Mathematics, [Central South University](https://www.csu.edu.cn/), ChangSha, China, supervised by Professor Shengjun LIU.
 
 ## Publications, Service & Collaborative Projects
