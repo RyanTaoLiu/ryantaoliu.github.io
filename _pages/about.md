@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Tao Liu - Ph.D. Student in Neural-Based Design and Manufacturing"
+title: "Tao Liu - Postdoctoral Research Associate"
 author_profile: true
 redirect_from: 
   - /about/
@@ -8,12 +8,12 @@ redirect_from:
 ---
 
 <div class="homepage-intro">
-  <p class="lead">I am <strong>Tao Liu</strong>, a Ph.D. student at the <a href="https://www.manchester.ac.uk/">University of Manchester</a>, supervised by Professor Charlie C.L. Wang, working in the field of <strong>neural-based design and manufacturing optimization</strong>. My research focuses on <span class="highlight-text">computational geometry, additive manufacturing, and robotics</span>.</p>
+  <p class="lead">I am <strong>Tao Liu</strong>, a postdoctoral Research Associate at the <a href="https://www.manchester.ac.uk/">University of Manchester</a>. My research focuses on <span class="highlight-text">computational geometry, additive manufacturing, and robotics</span>, with an emphasis on <strong>neural-based design and manufacturing optimization</strong>.</p>
 </div>
 
 ## Education
 
-- **2023 -- Present**: Ph.D. in Neural-Based Design and Manufacturing Optimization, [University of Manchester](https://www.manchester.ac.uk/), supervised by Professor Charlie C.L. Wang.
+- **2023 -- 2026**: Ph.D. in Neural-Based Design and Manufacturing Optimization, [University of Manchester](https://www.manchester.ac.uk/), supervised by Professor Charlie C.L. Wang. Ph.D. viva passed.
 - **Aug 2014 -- Jun 2020**: B.S. and M.S. in Computational Mathematics, [Central South University](https://www.csu.edu.cn/), ChangSha, China, supervised by Professor Shengjun LIU.
 
 ## Publications, Service & Collaborative Projects
@@ -68,7 +68,24 @@ I have published in journals and conferences such as **ACM Transactions on Graph
       <p class="selected-publication__award">Best Paper Award, SIGGRAPH Asia</p>
     </div>
   </div>
+  <div class="selected-publication">
+    <a class="selected-publication__image" href="https://yongxue-chen.github.io/hybManuAccEro/" target="_blank">
+      <img src="/images/publications/SIGAsia2025HybridManu.jpg" alt="Can Any Model Be Fabricated? Inverse Operation Based Planning for Hybrid Additive-Subtractive Manufacturing teaser">
+    </a>
+    <div class="selected-publication__content">
+      <h4><a href="https://yongxue-chen.github.io/hybManuAccEro/" target="_blank">Can Any Model Be Fabricated? Inverse Operation Based Planning for Hybrid Additive-Subtractive Manufacturing</a></h4>
+      <p class="selected-publication__authors">Yongxue Chen*, <strong>Tao LIU</strong>*, Yuming Huang, Weiming Wang, Tianyu Zhang, Kun Qian, Zikang Shi, Charlie C. L. Wang</p>
+      <p class="selected-publication__venue">ACM TOG / SIGGRAPH Asia, 2025</p>
+      <p class="selected-publication__note">* Co-first authors</p>
+    </div>
+  </div>
 </div>
+
+### Recent Collaborative Publications
+
+- [Singularity-controlled scalar fields for topology–toolpath co-optimization of continuous fiber-reinforced composites](https://doi.org/10.1016/j.compositesb.2026.114436) · *Composites Part B: Engineering*, 2027 (online December 2026).
+- [Field optimization for scalable and distortion-aware process planning in hybrid additive-subtractive manufacturing](https://yongxue-chen.github.io/hybManuFieldOpt/) · *ACM Transactions on Graphics*, SIGGRAPH Asia 2026.
+- [Implicit neural field-based process planning for multi-axis manufacturing](https://neelotpal-d.github.io/Implicit_MultiAxis/) · *Computer-Aided Design*, 2026.
 
 <p class="selected-publications__more"><a href="/publications/">View all publications</a></p>
 
@@ -97,7 +114,8 @@ I also serve as a reviewer for journals and conferences, including:
 
 ### Courses
 
-- **<a href="https://ryantaoliu.github.io/Vector3DP/" target="_blank">Vector3DP: Vector Fields for 3D Printing</a>**, SIGGRAPH Asia Course
+- **[Computational Fabrication with Multi-Axis 3D Printing]({{ '/teaching/vector3dp/' | relative_url }})**, SIGGRAPH Asia 2026, Kuala Lumpur. I lectured on design and fabrication co-optimization and co-led Vector3DP exercises on slicing, toolpaths, and G-code.
+- **Manchester follow-up workshop**, planned for 22 March 2027 at the Nancy Rothwell Building, University of Manchester. [Course plans and materials](https://ryantaoliu.github.io/Vector3DP/)
 
 ## Open Source Software
 

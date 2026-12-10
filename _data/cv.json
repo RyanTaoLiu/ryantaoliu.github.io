@@ -4,7 +4,7 @@
     "email": "tao.liu@manchester.ac.uk",
     "phone": "",
     "website": "https://ryantaoliu.github.io",
-    "summary": "Ph.D. Student in Neural-Based Design and Manufacturing Optimization at The University of Manchester",
+    "summary": "Postdoctoral Research Associate at The University of Manchester",
     "location": {
       "address": "Nancy Rothwell Building",
       "postalCode": "M13 9PL",
@@ -17,10 +17,18 @@
   "work": [
     {
       "company": "The University of Manchester",
-      "position": "Ph.D. Student",
+      "position": "Postdoctoral Research Associate",
+      "website": "",
+      "startDate": "Present",
+      "summary": "",
+      "highlights": []
+    },
+    {
+      "company": "The University of Manchester",
+      "position": "Doctoral Research",
       "website": "",
       "startDate": "2023",
-      "endDate": "Now",
+      "endDate": "2026",
       "summary": "Advised by Prof. Charlie C.L. Wang",
       "highlights": []
     },
@@ -40,7 +48,7 @@
       "area": "Ph.D. in Neural-Based Design and Manufacturing Optimization",
       "studyType": "",
       "startDate": "2023",
-      "endDate": "Now",
+      "endDate": "2026",
       "gpa": null,
       "courses": [],
       "summary": "Supervised by Prof. Charlie C.L. Wang"
@@ -115,6 +123,20 @@
     }
   ],
   "publications": [
+    {
+      "name": "Singularity-controlled scalar fields for topology–toolpath co-optimization of continuous fiber-reinforced composites",
+      "publisher": "Composites Part B: Engineering, 331, Article 114436",
+      "releaseDate": "2027",
+      "website": "https://doi.org/10.1016/j.compositesb.2026.114436",
+      "summary": "Zhuo Huang, Tao LIU, Yingjun Tian, Neelotpal Dutta, Yongxue Chen, Zhenmin Zou, Charlie C.L. Wang"
+    },
+    {
+      "name": "Implicit neural field-based process planning for multi-axis manufacturing: Direct control over collision avoidance and toolpath geometry",
+      "publisher": "Computer-Aided Design, 198, Article 104086",
+      "releaseDate": "2026",
+      "website": "https://doi.org/10.1016/j.cad.2026.104086",
+      "summary": "Neelotpal Dutta, Tianyu Zhang, Tao LIU, Yongxue Chen, Charlie C.L. Wang"
+    },
     {
       "name": "Co-optimization of structure and manufacturable semi-continuous layers for laminated composites",
       "publisher": "ACM Transactions on Graphics (SIGGRAPH 2026), 45(4), Article 146, 2026. DOI: 10.1145/3811393",
@@ -238,11 +260,11 @@
   "presentations": [],
   "teaching": [
     {
-      "course": "Vector3DP: Vector Fields for 3D Printing",
+      "course": "Computational Fabrication with Multi-Axis 3D Printing: Principles and Hands-on Practice",
       "institution": "SIGGRAPH Asia",
-      "date": "SIGGRAPH Asia",
-      "role": "Course",
-      "description": "https://ryantaoliu.github.io/Vector3DP/"
+      "date": "2 December 2026",
+      "role": "Lecturer",
+      "description": "Design and fabrication co-optimization and hands-on Vector3DP exercises, Kuala Lumpur, Malaysia."
     },
     {
       "course": "Graphics & Virtual Environments",
