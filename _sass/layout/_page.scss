@@ -336,6 +336,7 @@
 }
 
 .selected-publication__content {
+  h3,
   h4 {
     margin: 0 0 0.35em;
     font-size: $type-size-5;
@@ -353,6 +354,13 @@
   }
 }
 
+.selected-publication__summary {
+  margin: 0.45em 0 0;
+  font-size: $type-size-6;
+  line-height: 1.65;
+}
+
+.selected-publication__original-title,
 .selected-publication__authors {
   margin: 0 0 0.3em;
   font-size: $type-size-6;

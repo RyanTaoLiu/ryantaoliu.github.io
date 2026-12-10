@@ -11,9 +11,6 @@ main:
   - title: "Publications"
     url: /publications/
 
-  - title: "中文"
-    url: /zh/
-
   #- title: "Talks"
   #  url: /talks/    
 
@@ -34,3 +31,6 @@ main:
     
   #- title: "Guide"
   #  url: /markdown/
+
+  - title: "中文"
+    url: /zh/
