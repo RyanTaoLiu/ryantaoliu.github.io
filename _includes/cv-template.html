@@ -177,12 +177,13 @@
   
   {% if cv.service %}
   <!-- Academic Service -->
-  <div class="cv-section">
+  <div class="cv-section" id="academic-service">
     <h2>Academic Service</h2>
-    {% if cv.service.reviewer.size > 0 %}
+    {% assign reviewers = cv.service.recent_journal_reviews | concat: cv.service.reviewer %}
+    {% if reviewers.size > 0 %}
     <h3>Reviewer for Journals and Conferences</h3>
     <ul class="cv-list">
-      {% for reviewer in cv.service.reviewer %}
+      {% for reviewer in reviewers %}
       <li class="cv-item">
         <div class="cv-item-content">
           <div class="cv-item-title">{{ reviewer }}</div>

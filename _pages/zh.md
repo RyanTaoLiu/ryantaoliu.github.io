@@ -120,6 +120,8 @@ CCF 等级按刊载期刊标注，中科院分区采用 2025 年版大类分区�
 
 ## 学术服务与教学
 
+近期审稿期刊包括{{ site.data.cv.service.recent_journal_reviews | join: '、' }}。
+
 担任 ACM SIGGRAPH / SIGGRAPH Asia、ACM Symposium on Computational Fabrication、Computer-Aided Design、Computer Aided Geometric Design、IEEE Transactions on Visualization and Computer Graphics、Eurographics、Pacific Graphics、CAD/Graphics、Computers \& Graphics、Graphical Models、Advances in Engineering Software 等国际会议与期刊审稿人。
 
 曾担任曼彻斯特大学助教，参与 *Introduction to Programming 1*、*Fundamentals of Computer Architecture*、*Graphics & Virtual Environments*、*Additive Manufacturing & 3D Product Modelling* 与 *Experimental Methods* 等课程教学。

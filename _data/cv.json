@@ -317,6 +317,12 @@
     }
   ],
   "service": {
+    "recent_journal_reviews": [
+      "Robotics and Computer-Integrated Manufacturing",
+      "Additive Manufacturing",
+      "Engineering Applications of Artificial Intelligence",
+      "SoftwareX"
+    ],
     "reviewer": [
       "ACM SIGGRAPH and SIGGRAPH Asia",
       "Additive Manufacturing Process (AMP)",
